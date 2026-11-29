@@ -1,4 +1,4 @@
-import FrenchPlan from "./FrenchPlan"
+import Franch3O from "./French30";
 
 
 function App() {
@@ -6,7 +6,7 @@ function App() {
 
   return (
     <>
-    <FrenchPlan />
+    <Franch3O />
     </>
   )
 }
